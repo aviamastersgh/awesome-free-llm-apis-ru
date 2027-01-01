@@ -35,7 +35,7 @@ jobs:
           git -c user.name=awesome-free-llm-apis-ru -c user.email=bot@awesome-free-llm-apis-ru commit -q -m "update: services and limits"
           git pull -q --rebase origin main
           git push -q
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
