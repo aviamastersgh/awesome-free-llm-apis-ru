@@ -1,0 +1,653 @@
+# Бесплатные LLM API
+
+> Где взять бесплатный API нейросети: GigaChat, Yandex AI Studio, OVHcloud, Cloudflare и другие. Модели, лимиты, адреса и примеры кода.
+
+Коротко: бесплатный LLM API для жителей России – GigaChat API (365 млн токенов на 12 месяцев физлицам, карта не нужна). Без регистрации отвечают: FLOPMesh, deRouter, Kilo Code, LLM7.io, OVHcloud AI Endpoints. Официально закрыты для России: Google Gemini, Groq, OpenRouter.
+
+Последнее изменение данных: 2027-01-01. Данные о зарубежных сервисах: mnfst/awesome-free-llm-apis, CC0. Перевод и сведения о России: этот проект, MIT.
+
+## Данные
+
+- [Сервисы и модели](https://raw.githubusercontent.com/aviamastersgh/awesome-free-llm-apis-ru/main/data/providers.json): адреса API, модели, контекст и лимиты, JSON
+- [Россия](https://raw.githubusercontent.com/aviamastersgh/awesome-free-llm-apis-ru/main/data/russia.json): российские сервисы и закрытые с источниками, JSON
+
+## Инструкции
+
+- [Бесплатный LLM API: первый запрос на Python, curl и JavaScript](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/quick-start/): Как отправить первый запрос к бесплатному API нейросети: пример без ключа, код на Python и JavaScript, частые ошибки 401, 403 и 429.
+- [Какой бесплатный LLM API выбрать: пять вопросов и готовые варианты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/vybor/): Как выбрать бесплатный API нейросети под чат-бота, код, документы или учёбу: лимиты, контекст, карта, условия и запасной сервис.
+- [Чат-бот на бесплатном LLM API: память, роль и потоковый ответ на Python](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/chat-bot/): Готовый чат-бот на Python для любого сервиса в формате OpenAI: помнит разговор, отвечает по частям и не превышает контекст. Один файл.
+- [Бесплатный LLM API в Cline и Roo Code: настройка VS Code](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/editors/): Как подключить бесплатный API нейросети к Cline и Roo Code в VS Code и какую модель выбрать по контексту и лимитам.
+- [Обработка таблицы нейросетью: разбор отзывов через бесплатный API](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/razbor-otzyvov/): Как прогнать таблицу CSV через бесплатный LLM API на Python: темы отзывов, пауза между запросами, продолжение после сбоя. Готовый код.
+- [Какие LLM API работают из России: список на 2027 год](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/russia/): Какие API нейросетей официально работают из России, какие закрыты и чем заменить Gemini, Groq и OpenRouter.
+- [Ошибка 429 в LLM API: лимиты и запасной сервис на Python](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/limits/): Что значит 429 Too Many Requests в API нейросети, когда обновится лимит и как в коде перейти на запасной бесплатный сервис.
+- [Ошибки LLM API: 400, 401, 403, 404, 413, 429, 500 и 503](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/oshibki/): Что значат коды ошибок API нейросетей и что исправить: неверный ключ, страна, имя модели, длинный запрос, лимит, перегрузка. Таблица.
+- [Бесплатный LLM API без карты: на что смотреть в условиях](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/bez-oplaty-i-karty/): Чем отличаются бесплатный тариф, пробный период и кредиты, зачем сервису карта и какие строки в условиях LLM API проверить заранее.
+- [Как читать название модели: 120B, MoE, Instruct, Flash, контекст 128K](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli-terminy/): Что значат цифры и слова в названиях нейросетей: gpt-oss-120b, Qwen, GLM Flash, A4B, Instruct, Reasoning. Коротко и с примерами.
+
+## Страницы с данными
+
+- [Сервисы с бесплатным LLM API: таблица и фильтры](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/)
+- [GigaChat API: бесплатный доступ к API из России](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/gigachat-api/)
+- [Yandex AI Studio: бесплатный доступ к API из России](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/yandex-ai-studio/)
+- [Aion Labs: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/aion-labs/)
+- [Cohere: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/cohere/)
+- [Google Gemini: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/google-gemini/)
+- [Z AI (Zhipu AI): бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/z-ai-zhipu-ai/)
+- [AxForge: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/axforge/)
+- [CLōD: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/clod/)
+- [Cloudflare Workers AI: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/cloudflare-workers-ai/)
+- [FLOPMesh: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/flopmesh/)
+- [deRouter: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/derouter/)
+- [dl.new: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/dl-new/)
+- [Gonka Broker: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/gonka-broker/)
+- [Groq: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/groq/)
+- [InferDex: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/inferdex/)
+- [Inpherio: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/inpherio/)
+- [Kilo Code: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/kilo-code/)
+- [LLM7.io: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/llm7-io/)
+- [ModelScope: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/modelscope/)
+- [NVIDIA NIM: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/nvidia-nim/)
+- [OpenRouter: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/openrouter/)
+- [OVHcloud AI Endpoints: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/ovhcloud-ai-endpoints/)
+- [Runcrate: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/runcrate/)
+- [SiliconFlow: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/siliconflow/)
+- [Vaaya: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/vaaya/)
+- [Бесплатные модели нейросетей через API: общая таблица](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/)
+- [gpt-oss: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/gpt-oss/)
+- [Gemma: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/gemma/)
+- [Qwen: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/qwen/)
+- [GLM: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/glm/)
+- [DeepSeek: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/deepseek/)
+- [Llama: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/llama/)
+- [Nemotron: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/nemotron/)
+- [Mistral: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/mistral/)
+- [Command и Aya: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/command/)
+- [Gemini: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/gemini/)
+
+## Ответы на частые вопросы
+
+- **Где взять бесплатный API нейросети в России?** В GigaChat API: физлицам дают 365 млн токенов на год, карта не нужна. Запасной вариант – Yandex AI Studio с грантом для новых пользователей.
+- **Какой LLM API работает без регистрации?** OVHcloud AI Endpoints, Kilo Code, LLM7.io и deRouter отвечают без ключа. Лимиты у них маленькие: для проверки идеи хватит, для бота с посетителями нет.
+- **Есть ли бесплатный ChatGPT API?** Постоянного бесплатного тарифа OpenAI API в этом списке нет. Близкая замена – открытая модель gpt-oss-120b от OpenAI: её бесплатно дают несколько площадок.
+- **Можно ли использовать бесплатный ключ в своём продукте?** Не всегда. Cohere разрешает только некоммерческие проекты, NVIDIA – только разработку. Перед запуском прочитайте условия сервиса.
+- **Почему API отвечает ошибкой 429?** Закончился лимит запросов или токенов. Как обработать её в коде.
+- **Какой бесплатный API подойдёт для Telegram-бота?** Тот, где считают запросы в день и их хватит вашим посетителям. Поставьте второй сервис запасным. Готовый бот с памятью.
+- **Где бесплатно взять API DeepSeek, Qwen или Gemma?** Это открытые модели, их дают сразу несколько площадок. Удобнее искать в таблице моделей.
+- **Чем бесплатный тариф отличается от пробного?** У бесплатного лимит возвращается каждый день или месяц. Пробные кредиты заканчиваются один раз. На что смотреть в условиях.
+- **Почему ответ пустой?** Рассуждающая модель потратила весь предел на размышление. Увеличьте max_tokens. Другие ошибки.
+- **Безопасно ли отправлять личные данные?** На бесплатных тарифах нет. Часть сервисов сохраняет запросы и учит на них модели.
+
+## Связанные проекты
+
+- [Бесплатный VPN для России](https://aviamastersgh.github.io/vpn-free-russia/): Подписка с проверкой серверов каждые 2 часа и инструкции для любых устройств
+- [Прокси для Telegram](https://aviamastersgh.github.io/mtproto-free-russia/): MTProto с подключением в одно нажатие, обновление каждые 2 часа
+- [Нейросети в России](https://aviamastersgh.github.io/free-ai-russia/): Чаты и API, которые работают без VPN, боты, промпты, модели на своём компьютере
+- [VPN без лишних слов](https://aviamastersgh.github.io/vpn-articles/): Короткие разборы: почему VPN отваливается и что проверить
+- [VLESS и Reality](https://github.com/aviamastersgh/vless-russia): Как устроена ссылка vless://, какие программы подходят, ошибки и свой сервер
+- [Конфиги по протоколам](https://github.com/aviamastersgh/vpn-configs-russia): Отдельные файлы VLESS, Trojan, Shadowsocks, VMess и Hysteria2
+- [VPN с нуля за 7 шагов](https://github.com/aviamastersgh/vpn-guides-russia): Курс для новичка: от выбора программы до раздельного трафика
+- [Проверка VPN-подписки](https://github.com/aviamastersgh/vpn-tools-russia): Программа на Python: какие серверы из подписки отвечают с вашего компьютера
+- [Свой прокси для Telegram](https://github.com/aviamastersgh/telegram-proxy-russia): MTProto и SOCKS5 на своём сервере через Docker
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/quick-start/ -->
+# Первый запрос к бесплатному LLM API: curl, Python и JavaScript
+
+Почти все сервисы из списка понимают запросы в формате OpenAI. Поэтому один и тот же код подходит к любому: меняются только адрес, ключ и имя модели.
+
+## Без ключа: проверить за минуту
+
+OVHcloud отвечает без регистрации, два запроса в минуту. Вставьте команду в терминал Linux или macOS:
+
+```bash
+curl https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{"model": "gpt-oss-20b", "messages": [{"role": "user", "content": "Придумай три названия для кофейни"}]}'
+```
+
+Ответ придёт в поле `choices[0].message.content`.
+
+## С ключом: подготовка
+
+1. Выберите сервис в [таблице](../README.md#-быстрый-выбор) и получите ключ по ссылке в его названии.
+2. Возьмите из раздела сервиса **Base URL** и имя модели.
+3. Сохраните их в переменных, чтобы ключ не попал в код:
+
+```bash
+export LLM_BASE_URL="Base URL сервиса"
+export LLM_API_KEY="ваш ключ"
+export LLM_MODEL="имя модели"
+```
+
+В Windows PowerShell вместо `export ИМЯ="..."` пишите `$env:ИМЯ = "..."`.
+
+## Python
+
+```bash
+pip install openai
+```
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(base_url=os.environ["LLM_BASE_URL"], api_key=os.environ["LLM_API_KEY"])
+answer = client.chat.completions.create(
+    model=os.environ["LLM_MODEL"],
+    messages=[{"role": "user", "content": "Придумай три названия для кофейни"}],
+)
+print(answer.choices[0].message.content)
+```
+
+## JavaScript
+
+Библиотеки не нужны, хватит Node.js 18 или новее. Сохраните файл как `ask.mjs` и запустите `node ask.mjs`:
+
+```javascript
+const response = await fetch(`${process.env.LLM_BASE_URL.replace(/\/$/, "")}/chat/completions`, {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    Authorization: `Bearer ${process.env.LLM_API_KEY}`,
+  },
+  body: JSON.stringify({
+    model: process.env.LLM_MODEL,
+    messages: [{ role: "user", content: "Придумай три названия для кофейни" }],
+  }),
+});
+const data = await response.json();
+console.log(response.ok ? data.choices[0].message.content : data);
+```
+
+## У кого адрес для этого кода другой
+
+| Сервис | Base URL для формата OpenAI |
+|---|---|
+| Cohere | `https://api.cohere.ai/compatibility/v1` |
+| Google Gemini | `https://generativelanguage.googleapis.com/v1beta/openai/` |
+| Cloudflare Workers AI | `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` |
+| GigaChat | Своя библиотека, [инструкция](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/gigachat-api.md) |
+
+## Если не работает
+
+| Ошибка | Что проверить |
+|---|---|
+| `401` | Ключ скопирован целиком, без пробелов |
+| `403` | Сервис не пускает из вашей страны или просит подтвердить аккаунт |
+| `404` | Имя модели и адрес: лишний или пропущенный `/v1` |
+| `429` | Закончился лимит: [что делать](limits.md) |
+
+Ключ – это пароль. Если он попал на GitHub, удалите его в кабинете сервиса и создайте новый.
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/vybor/ -->
+# Какой бесплатный LLM API выбрать
+
+Сначала решите, что будет делать программа. Самая умная модель бесполезна, если дневной лимит заканчивается к обеду.
+
+## Пять вопросов
+
+1. **Откуда вы?** Из России официально доступны [не все сервисы](russia.md).
+2. **Сколько запросов в день?** Посчитайте: 20 человек по 10 вопросов – это 200 запросов.
+3. **Насколько длинные тексты?** Страница – примерно тысяча токенов. Вопрос и ответ вместе должны поместиться в контекст.
+4. **Это бизнес или учёба?** Часть бесплатных ключей разрешена только для проб и некоммерческих проектов.
+5. **Есть ли личные данные?** Тогда бесплатный облачный тариф не подходит.
+
+## Что искать под задачу
+
+| Задача | На что смотреть | Частая ошибка |
+|---|---|---|
+| Проверить идею | Сервис без регистрации | Сразу строить на нём продукт |
+| Чат-бот | Запросы в день и в минуту | Отправлять всю переписку каждый раз |
+| Помощник для кода | Контекст от 128K, ответ от 8K | Брать сервис с 50 запросами в день |
+| Обработка текстов ночью | Токены в день | Запускать всё одновременно |
+| Поиск по документам | Есть ли эмбеддинги | Вставлять документ целиком |
+| Картинки на входе | «картинки» в столбце «Понимает» | Путать с генерацией картинок |
+
+## Проверьте сервис за 15 минут
+
+1. Прочитайте условия: коммерция, обучение на ваших данных, страны.
+2. Отправьте [первый запрос](quick-start.md).
+3. Отправьте пять своих настоящих вопросов на русском.
+4. Засеките время ответа вечером, когда нагрузка выше.
+5. Найдите замену на случай, если сервис закроется. Бесплатные тарифы исчезают без предупреждения.
+
+## Заложите замену сразу
+
+Храните адрес, ключ и имя модели в настройках, а не в коде. Тогда переход займёт минуту. Готовый пример: [код с запасным сервисом](limits.md).
+
+## Вопросы и ответы
+
+**Сколько сервисов нужно для бота?** Минимум два. Когда у первого закончится лимит, отвечать будет второй.
+
+**Большая модель всегда лучше?** Нет. Для классификации, перевода и коротких ответов маленькая быстрее, а её лимиты часто выше.
+
+**Что значит «Не проверено» в столбце «Россия»?** Официального ответа мы не нашли. Сервис может открыться, а потом отказать при регистрации.
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/chat-bot/ -->
+# Чат-бот с памятью на бесплатном API: один файл на Python
+
+Модель не помнит прошлые сообщения: программа каждый раз отправляет их заново. Поэтому память бота – это список реплик, который нужно вовремя подрезать.
+
+## Подготовка
+
+```bash
+pip install openai
+export LLM_BASE_URL="Base URL сервиса"
+export LLM_API_KEY="ваш ключ"
+export LLM_MODEL="имя модели"
+```
+
+Адрес и модель возьмите в [списке](../README.md). Как получить ключ, сказано в [первом запросе](quick-start.md).
+
+## Код
+
+```python
+import os
+from openai import OpenAI, RateLimitError
+
+ROLE = "Ты помощник цветочного магазина. Отвечай по-русски, не длиннее трёх предложений."
+KEEP = 12  # столько последних реплик помнит бот
+
+client = OpenAI(base_url=os.environ["LLM_BASE_URL"], api_key=os.environ["LLM_API_KEY"], max_retries=3)
+history = []
+
+while question := input("Вы: ").strip():
+    history.append({"role": "user", "content": question})
+    try:
+        stream = client.chat.completions.create(
+            model=os.environ["LLM_MODEL"],
+            messages=[{"role": "system", "content": ROLE}, *history[-KEEP:]],
+            max_tokens=400,
+            stream=True,
+        )
+        answer = ""
+        print("Бот: ", end="")
+        for part in stream:
+            text = part.choices[0].delta.content or "" if part.choices else ""
+            answer += text
+            print(text, end="", flush=True)
+        print()
+        history.append({"role": "assistant", "content": answer})
+    except RateLimitError:
+        history.pop()
+        print("Лимит закончился, подождите минуту")
+```
+
+Пустая строка завершает разговор.
+
+## Что поменять под себя
+
+- **ROLE** – кто отвечает, каким тоном и чего не делает.
+- **KEEP** – меньше реплик, меньше токенов. Для длинных бесед просите модель раз в 20 сообщений сжать историю в пять строк.
+- **max_tokens** – предел ответа. Если фразы обрываются, увеличьте.
+
+## Подключить к Telegram
+
+Логика та же, но у каждого человека своя история: храните словарь `{номер_чата: [реплики]}`. Готовый бот с GigaChat: [инструкция](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/telegram-bot.md).
+
+## Вопросы и ответы
+
+**Почему бот забывает начало разговора?** Сработал `KEEP`. Увеличьте его или храните важные факты в `ROLE`.
+
+**Почему ответ приходит на английском?** Допишите в роль «Отвечай только по-русски». Если не помогло, возьмите модель крупнее.
+
+**Можно ли пустить на бесплатный ключ посетителей сайта?** Проверьте условия сервиса и ограничьте число вопросов на человека. Ключ держите на сервере, не в коде страницы.
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/editors/ -->
+# Бесплатный LLM API в редакторе кода: Cline и Roo Code
+
+Помощники для VS Code умеют работать с любым сервисом, который понимает формат OpenAI.
+
+## Настройка
+
+1. Получите ключ в сервисе из [списка](../README.md#-быстрый-выбор).
+2. В VS Code откройте раздел расширений и установите **Cline** или **Roo Code**.
+3. В настройках расширения выберите **API Provider → OpenAI Compatible**.
+4. Вставьте **Base URL** сервиса, ключ и имя модели из таблицы.
+5. Попросите о мелочи: «Объясни, что делает этот файл».
+
+## Какую модель выбрать
+
+Помощник за одну задачу отправляет десятки запросов и читает много файлов. Поэтому смотрите на три столбца:
+
+| Столбец | Чего хватит |
+|---|---|
+| Контекст | От 32K, лучше 128K и больше |
+| Макс. ответ | От 8K, иначе файл оборвётся на середине |
+| Лимит | 50 запросов в день закончатся на одной-двух задачах |
+
+Удобнее сервисы, где считают токены за неделю или месяц, а не запросы.
+
+## Если бесплатного лимита мало
+
+- Запустите модель [на своём компьютере](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/vs-code.md): там лимитов нет.
+- Давайте помощнику один файл и одну задачу.
+- Поставьте второй сервис запасным профилем и переключайтесь вручную.
+
+Код с паролями, ключами и данными клиентов в бесплатный сервис не отправляйте: его могут сохранить.
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/razbor-otzyvov/ -->
+# Разбор отзывов нейросетью: таблица на входе, таблица на выходе
+
+Программа читает `otzyvy.csv`, для каждой строки спрашивает модель и записывает тему и настроение. Если лимит закончится на середине, при следующем запуске она продолжит с того же места.
+
+## Исходный файл
+
+Нужен столбец `text`, кодировка UTF-8:
+
+```text
+text
+Привезли быстро, упаковка целая
+Ждал курьера три часа, никто не позвонил
+```
+
+## Код
+
+```python
+import csv
+import os
+import time
+from pathlib import Path
+
+from openai import OpenAI
+
+client = OpenAI(base_url=os.environ["LLM_BASE_URL"], api_key=os.environ["LLM_API_KEY"], max_retries=5)
+THEMES = "доставка, качество, цена, поддержка, другое"
+ready = Path("gotovo.csv")
+done = sum(1 for _ in csv.reader(ready.open(encoding="utf-8"))) if ready.exists() else 0
+
+with open("otzyvy.csv", encoding="utf-8") as source, ready.open("a", encoding="utf-8", newline="") as target:
+    writer = csv.writer(target)
+    for number, row in enumerate(csv.DictReader(source)):
+        if number < done:
+            continue
+        answer = client.chat.completions.create(
+            model=os.environ["LLM_MODEL"],
+            messages=[{"role": "user", "content": (
+                f"Определи тему отзыва ({THEMES}) и настроение (хорошее, плохое). "
+                f"Ответь двумя словами через запятую.\nОтзыв: {row['text']}"
+            )}],
+            max_tokens=200,
+            temperature=0,
+        )
+        writer.writerow([row["text"], (answer.choices[0].message.content or "").strip().lower()])
+        target.flush()
+        print(number + 1, "готово")
+        time.sleep(4)  # 15 запросов в минуту
+```
+
+Паузу подберите по столбцу «Лимит»: 60 секунд разделите на число запросов в минуту.
+
+## Проверьте качество
+
+1. Разберите вручную 30 строк.
+2. Сравните с ответами модели.
+3. Если совпало меньше 27, уточните темы и добавьте в запрос два примера.
+
+Рассуждающие модели тратят токены на размышление. Если ответ пустой, увеличьте `max_tokens`.
+
+## Вопросы и ответы
+
+**Можно ли отправить сразу 20 отзывов одним запросом?** Да, это экономит лимит запросов. Пронумеруйте их и попросите ответить списком с теми же номерами, затем проверьте, что номеров столько же.
+
+**Зачем `temperature=0`?** Ответы становятся стабильнее: один и тот же отзыв чаще получает ту же тему.
+
+**А если в отзывах имена и телефоны?** Замените их до отправки или возьмите [модель на своём компьютере](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/local.md).
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/russia/ -->
+# Какие LLM API доступны из России
+
+## Работают официально
+
+- **GigaChat API** – 365 млн токенов на год физлицам. [Инструкция](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/gigachat-api.md).
+- **Yandex AI Studio** – модели Яндекса и открытые модели за рубли, новым пользователям грант. [Инструкция](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/yandex-ai-studio.md).
+- **Любая открытая модель на своём компьютере**. [Инструкция](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/local.md).
+
+## Закрыты
+
+| Сервис | Откуда известно |
+|---|---|
+| Google Gemini | [Список регионов Google](https://ai.google.dev/gemini-api/docs/available-regions) |
+| Groq | [Ответ в сообществе Groq](https://community.groq.com/t/what-geographic-regions-does-groqcloud-serve/833) |
+| OpenRouter | [Сообщение со ссылкой на Cloud.ru](https://incrussia.ru/news/cloud-ru-otkryl-rossijskomu-biznesu-dostup-k-zarubezhnym-ii-modelyam/) |
+
+## Что значит «не проверено»
+
+Официального ответа про Россию мы не нашли. Сервис может открыться, а потом отказать при регистрации, на проверке телефона или карты. Прежде чем строить на нём бота, прочитайте условия использования и держите запасной вариант.
+
+VPN меняет адрес, но не правила. Если сервис прямо закрыл страну, аккаунт могут удалить вместе с ключом. Inpherio, например, не даёт бесплатные модели аккаунтам, созданным через VPN.
+
+## Чем заменить
+
+| Задача | Замена |
+|---|---|
+| Бот с ответами на русском | GigaChat API |
+| Большая модель для кода | Открытые модели в Yandex AI Studio |
+| Личные документы | Модель на своём компьютере |
+
+### [🚀 Нужен стабильный VPN для работы и учёбы?](https://aviamastersgh.github.io/vpn-free-russia/go/llm-doc/)
+
+<sub>Ссылка на VPN партнёрская: проект получает процент, если вы оплатите.</sub>
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/limits/ -->
+# Ошибка 429 и лимиты бесплатных LLM API
+
+`429 Too Many Requests` значит, что закончился лимит. Программа не сломалась: нужно подождать или обратиться к другому сервису.
+
+## Какой лимит закончился
+
+| Лимит | Когда обновится | Что помогает |
+|---|---|---|
+| RPM, запросы в минуту | Через минуту | Пауза между запросами |
+| TPM, токены в минуту | Через минуту | Короче вопрос и история разговора |
+| RPD, запросы в день | Раз в сутки, часто в 00:00 UTC | Запасной сервис |
+| TPD, токены в день | Раз в сутки | Запасной сервис или модель поменьше |
+| Одновременные запросы | Когда закончится предыдущий | Отправлять по одному |
+
+Сервис часто сам подсказывает, сколько ждать: посмотрите заголовок ответа `Retry-After`.
+
+## Код с запасным сервисом
+
+Программа по очереди пробует сервисы из списка. Библиотека `openai` сама повторяет запрос при коротких сбоях, а если лимит не отпустил, берётся следующий сервис.
+
+```python
+import os
+from openai import APIConnectionError, APIStatusError, OpenAI
+
+SERVICES = [  # адрес, переменная с ключом, модель
+    ("https://адрес-первого/v1", "FIRST_KEY", "модель-первого"),
+    ("https://адрес-второго/v1", "SECOND_KEY", "модель-второго"),
+]
+
+
+def ask(question):
+    for base_url, key, model in SERVICES:
+        client = OpenAI(base_url=base_url, api_key=os.environ[key], max_retries=2, timeout=60)
+        try:
+            answer = client.chat.completions.create(
+                model=model,
+                messages=[{"role": "user", "content": question}],
+                max_tokens=800,
+            )
+            return answer.choices[0].message.content
+        except (APIConnectionError, APIStatusError) as error:
+            print(f"{base_url}: {error}")
+    raise RuntimeError("Ни один сервис не ответил")
+
+
+print(ask("Придумай три названия для кофейни"))
+```
+
+Не заводите несколько аккаунтов в одном сервисе, чтобы обойти лимит: правила почти везде это запрещают, и закрыть могут все сразу.
+
+## Как тратить меньше
+
+- **Ограничьте ответ.** `max_tokens` не даст модели писать страницу вместо абзаца.
+- **Не отправляйте всю переписку.** Хватит последних реплик и короткого итога предыдущих.
+- **Сохраняйте ответы.** Одинаковый вопрос не нужно задавать дважды.
+- **Берите модель по задаче.** Для сортировки писем и перевода хватит маленькой.
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/oshibki/ -->
+# Ошибки LLM API: что значит код и что исправить
+
+| Код | Что случилось | Что сделать |
+|---|---|---|
+| `400` | Сервис не понял запрос | Уберите лишние параметры, проверьте роли сообщений |
+| `401` | Ключ не принят | Скопируйте заново, проверьте пробелы и переменную |
+| `402` | Закончились деньги или кредиты | Возьмите бесплатную модель или другой сервис |
+| `403` | Нет доступа | Страна, неподтверждённый аккаунт или закрытая модель |
+| `404` | Нет такой модели или адреса | Сверьте имя модели и `/v1` в адресе |
+| `413` | Слишком длинный запрос | Сократите текст или делите на части |
+| `422` | Неверное значение параметра | Посмотрите поле в тексте ошибки |
+| `429` | Закончился лимит | [Пауза или запасной сервис](limits.md) |
+| `500`, `502` | Сбой у сервиса | Повторите через минуту |
+| `503`, `529` | Сервис перегружен | Повторяйте реже: через 2, 4, 8 секунд |
+
+## Найти причину за три шага
+
+**1. Посмотрите текст ошибки целиком.** Чаще всего ответ уже там.
+
+```python
+from openai import APIStatusError
+
+try:
+    answer = client.chat.completions.create(model=model, messages=messages)
+except APIStatusError as error:
+    print(error.status_code, error.response.text)
+```
+
+**2. Спросите список моделей.** Если он пришёл, ключ и адрес верные.
+
+```python
+for m in client.models.list():
+    print(m.id)
+```
+
+**3. Отправьте самый короткий запрос.** Одно сообщение «Привет», без истории и параметров. Работает? Возвращайте параметры по одному.
+
+## Запрос прошёл, но ответ пустой
+
+- Рассуждающая модель потратила весь `max_tokens` на размышление. Увеличьте предел.
+- Поле `finish_reason` равно `length`: ответ обрезан.
+- Сработал фильтр содержания: `finish_reason` равен `content_filter`.
+
+## Вопросы и ответы
+
+**Почему в браузере работает, а в коде нет?** В браузере вы вошли по логину, а код использует ключ. Проверьте, что ключ создан в том же аккаунте и проекте.
+
+**Ошибка CORS на сайте – что это?** Браузер не пускает запрос прямо к API. Вызывайте его со своего сервера: так и ключ не увидят посетители.
+
+**Сколько раз повторять запрос?** Два-три раза с растущей паузой. На коды 400, 401, 403 и 404 повтор не поможет.
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/bez-oplaty-i-karty/ -->
+# Бесплатный LLM API без карты: что скрывается за словом «бесплатно»
+
+| Вид | Что это | Чем закончится |
+|---|---|---|
+| Бесплатный тариф | Лимит обновляется каждый день или месяц | Ошибкой 429, потом лимит вернётся |
+| Пробные кредиты | Сумма на счёте со сроком | Запросы станут платными или остановятся |
+| Без ключа | Отвечает всем подряд | Лимит общий на адрес, сервис могут закрыть |
+| Своя модель | Работает на вашем компьютере | Ничем, пока есть электричество |
+
+## Зачем просят карту
+
+Чтобы один человек не завёл сто аккаунтов. Деньги при проверке обычно не списывают, но посмотрите, что будет после лимита: остановка или автоматическая оплата. Если сервис умеет, поставьте предел расходов в ноль.
+
+## Что найти в условиях
+
+Откройте страницу условий и поищите по словам:
+
+- `commercial` – можно ли брать для бизнеса;
+- `train` или `improve` – учат ли модели на ваших запросах;
+- `supported countries` – пускают ли вашу страну;
+- `retention` – сколько хранят запросы;
+- `multiple accounts` – что будет за второй аккаунт.
+
+## Опасные признаки
+
+- Нет названия компании и страницы условий.
+- Обещают платные модели «без лимитов» бесплатно.
+- Просят ключ от другого сервиса или пароль.
+- Ключ продают в чате или выкладывают списком.
+
+Чужие ключи из интернета – это краденые деньги. Их быстро отзывают, а ваши запросы видит посторонний человек.
+
+## Вопросы и ответы
+
+**Есть ли API без регистрации вообще?** Да, в [списке](../README.md#-быстрый-выбор) они отмечены «Ничего». Подходят для пробы, а не для постоянной работы.
+
+**Можно ли завести второй аккаунт, когда лимит закончился?** Почти все сервисы это запрещают и блокируют оба. Честный путь – [запасной сервис](limits.md).
+
+**Станет ли бесплатный тариф платным?** Может, и часто без долгого предупреждения. Поэтому держите адрес и модель в настройках.
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>
+
+---
+
+<!-- https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli-terminy/ -->
+# Как читать название модели
+
+Имя вроде `gemma-4-26b-a4b-it` – это короткая характеристика. Разберём по частям.
+
+| Часть | Значение | Что это даёт вам |
+|---|---|---|
+| `gemma`, `qwen`, `glm` | Семейство | Кто создал модель |
+| `4`, `3.5` | Поколение | Новее обычно лучше при том же размере |
+| `26b`, `120b` | Миллиарды параметров | Больше – умнее и медленнее |
+| `a4b` | Сколько параметров работает сразу | Отвечает быстро, как маленькая |
+| `it`, `instruct`, `chat` | Обучена выполнять просьбы | Нужна именно такая |
+| `base` | Только продолжает текст | Для чата не подходит |
+| `flash`, `lite`, `mini` | Облегчённая | Быстрее, лимиты выше |
+| `reasoning`, `thinking` | Сначала рассуждает | Сильнее в логике, дольше отвечает |
+| `vl`, `vision`, `omni` | Понимает картинки или звук | Можно отправить фото |
+| `coder` | Обучена на коде | Для редактора кода |
+| `fp8`, `q4` | Сжатие | Меньше памяти, чуть ниже качество |
+
+## Контекст
+
+`128K` – это 128 тысяч токенов на вопрос, историю и ответ вместе. Русское слово занимает в среднем 2–3 токена. Длинный контекст не значит, что модель внимательна ко всему тексту: важное пишите в начале или в конце.
+
+## Открытая и закрытая
+
+Открытую модель можно скачать, и её бесплатно дают сразу несколько площадок. Поэтому код, написанный под `gpt-oss-120b`, легко перенести к другому сервису. Закрытая живёт только у владельца.
+
+## Вопросы и ответы
+
+**Одинаковая ли модель у разных сервисов?** Имя одно, но сжатие, скорость и предел ответа могут отличаться. Проверьте на своих вопросах.
+
+**Какого размера хватит для русского языка?** Для коротких ответов – от 8–12 миллиардов параметров. Для длинных текстов удобнее от 30.
+
+**Где посмотреть, кто бесплатно даёт модель?** На странице [моделей](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/) нашего сайта.
+
+<p><a href="../README.md"><strong>← Весь список</strong></a></p>

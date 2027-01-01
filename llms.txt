@@ -1,0 +1,90 @@
+# Бесплатные LLM API
+
+> Где взять бесплатный API нейросети: GigaChat, Yandex AI Studio, OVHcloud, Cloudflare и другие. Модели, лимиты, адреса и примеры кода.
+
+Коротко: бесплатный LLM API для жителей России – GigaChat API (365 млн токенов на 12 месяцев физлицам, карта не нужна). Без регистрации отвечают: FLOPMesh, deRouter, Kilo Code, LLM7.io, OVHcloud AI Endpoints. Официально закрыты для России: Google Gemini, Groq, OpenRouter.
+
+Последнее изменение данных: 2027-01-01. Данные о зарубежных сервисах: mnfst/awesome-free-llm-apis, CC0. Перевод и сведения о России: этот проект, MIT.
+
+## Данные
+
+- [Сервисы и модели](https://raw.githubusercontent.com/aviamastersgh/awesome-free-llm-apis-ru/main/data/providers.json): адреса API, модели, контекст и лимиты, JSON
+- [Россия](https://raw.githubusercontent.com/aviamastersgh/awesome-free-llm-apis-ru/main/data/russia.json): российские сервисы и закрытые с источниками, JSON
+
+## Инструкции
+
+- [Бесплатный LLM API: первый запрос на Python, curl и JavaScript](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/quick-start/): Как отправить первый запрос к бесплатному API нейросети: пример без ключа, код на Python и JavaScript, частые ошибки 401, 403 и 429.
+- [Какой бесплатный LLM API выбрать: пять вопросов и готовые варианты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/vybor/): Как выбрать бесплатный API нейросети под чат-бота, код, документы или учёбу: лимиты, контекст, карта, условия и запасной сервис.
+- [Чат-бот на бесплатном LLM API: память, роль и потоковый ответ на Python](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/chat-bot/): Готовый чат-бот на Python для любого сервиса в формате OpenAI: помнит разговор, отвечает по частям и не превышает контекст. Один файл.
+- [Бесплатный LLM API в Cline и Roo Code: настройка VS Code](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/editors/): Как подключить бесплатный API нейросети к Cline и Roo Code в VS Code и какую модель выбрать по контексту и лимитам.
+- [Обработка таблицы нейросетью: разбор отзывов через бесплатный API](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/razbor-otzyvov/): Как прогнать таблицу CSV через бесплатный LLM API на Python: темы отзывов, пауза между запросами, продолжение после сбоя. Готовый код.
+- [Какие LLM API работают из России: список на 2027 год](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/russia/): Какие API нейросетей официально работают из России, какие закрыты и чем заменить Gemini, Groq и OpenRouter.
+- [Ошибка 429 в LLM API: лимиты и запасной сервис на Python](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/limits/): Что значит 429 Too Many Requests в API нейросети, когда обновится лимит и как в коде перейти на запасной бесплатный сервис.
+- [Ошибки LLM API: 400, 401, 403, 404, 413, 429, 500 и 503](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/oshibki/): Что значат коды ошибок API нейросетей и что исправить: неверный ключ, страна, имя модели, длинный запрос, лимит, перегрузка. Таблица.
+- [Бесплатный LLM API без карты: на что смотреть в условиях](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/bez-oplaty-i-karty/): Чем отличаются бесплатный тариф, пробный период и кредиты, зачем сервису карта и какие строки в условиях LLM API проверить заранее.
+- [Как читать название модели: 120B, MoE, Instruct, Flash, контекст 128K](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli-terminy/): Что значат цифры и слова в названиях нейросетей: gpt-oss-120b, Qwen, GLM Flash, A4B, Instruct, Reasoning. Коротко и с примерами.
+
+## Страницы с данными
+
+- [Сервисы с бесплатным LLM API: таблица и фильтры](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/)
+- [GigaChat API: бесплатный доступ к API из России](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/gigachat-api/)
+- [Yandex AI Studio: бесплатный доступ к API из России](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/yandex-ai-studio/)
+- [Aion Labs: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/aion-labs/)
+- [Cohere: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/cohere/)
+- [Google Gemini: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/google-gemini/)
+- [Z AI (Zhipu AI): бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/z-ai-zhipu-ai/)
+- [AxForge: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/axforge/)
+- [CLōD: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/clod/)
+- [Cloudflare Workers AI: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/cloudflare-workers-ai/)
+- [FLOPMesh: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/flopmesh/)
+- [deRouter: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/derouter/)
+- [dl.new: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/dl-new/)
+- [Gonka Broker: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/gonka-broker/)
+- [Groq: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/groq/)
+- [InferDex: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/inferdex/)
+- [Inpherio: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/inpherio/)
+- [Kilo Code: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/kilo-code/)
+- [LLM7.io: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/llm7-io/)
+- [ModelScope: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/modelscope/)
+- [NVIDIA NIM: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/nvidia-nim/)
+- [OpenRouter: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/openrouter/)
+- [OVHcloud AI Endpoints: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/ovhcloud-ai-endpoints/)
+- [Runcrate: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/runcrate/)
+- [SiliconFlow: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/siliconflow/)
+- [Vaaya: бесплатный API, модели и лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/services/vaaya/)
+- [Бесплатные модели нейросетей через API: общая таблица](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/)
+- [gpt-oss: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/gpt-oss/)
+- [Gemma: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/gemma/)
+- [Qwen: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/qwen/)
+- [GLM: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/glm/)
+- [DeepSeek: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/deepseek/)
+- [Llama: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/llama/)
+- [Nemotron: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/nemotron/)
+- [Mistral: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/mistral/)
+- [Command и Aya: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/command/)
+- [Gemini: где взять бесплатный API и какие лимиты](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/modeli/gemini/)
+
+## Ответы на частые вопросы
+
+- **Где взять бесплатный API нейросети в России?** В GigaChat API: физлицам дают 365 млн токенов на год, карта не нужна. Запасной вариант – Yandex AI Studio с грантом для новых пользователей.
+- **Какой LLM API работает без регистрации?** OVHcloud AI Endpoints, Kilo Code, LLM7.io и deRouter отвечают без ключа. Лимиты у них маленькие: для проверки идеи хватит, для бота с посетителями нет.
+- **Есть ли бесплатный ChatGPT API?** Постоянного бесплатного тарифа OpenAI API в этом списке нет. Близкая замена – открытая модель gpt-oss-120b от OpenAI: её бесплатно дают несколько площадок.
+- **Можно ли использовать бесплатный ключ в своём продукте?** Не всегда. Cohere разрешает только некоммерческие проекты, NVIDIA – только разработку. Перед запуском прочитайте условия сервиса.
+- **Почему API отвечает ошибкой 429?** Закончился лимит запросов или токенов. Как обработать её в коде.
+- **Какой бесплатный API подойдёт для Telegram-бота?** Тот, где считают запросы в день и их хватит вашим посетителям. Поставьте второй сервис запасным. Готовый бот с памятью.
+- **Где бесплатно взять API DeepSeek, Qwen или Gemma?** Это открытые модели, их дают сразу несколько площадок. Удобнее искать в таблице моделей.
+- **Чем бесплатный тариф отличается от пробного?** У бесплатного лимит возвращается каждый день или месяц. Пробные кредиты заканчиваются один раз. На что смотреть в условиях.
+- **Почему ответ пустой?** Рассуждающая модель потратила весь предел на размышление. Увеличьте max_tokens. Другие ошибки.
+- **Безопасно ли отправлять личные данные?** На бесплатных тарифах нет. Часть сервисов сохраняет запросы и учит на них модели.
+
+## Связанные проекты
+
+- [Бесплатный VPN для России](https://aviamastersgh.github.io/vpn-free-russia/): Подписка с проверкой серверов каждые 2 часа и инструкции для любых устройств
+- [Прокси для Telegram](https://aviamastersgh.github.io/mtproto-free-russia/): MTProto с подключением в одно нажатие, обновление каждые 2 часа
+- [Нейросети в России](https://aviamastersgh.github.io/free-ai-russia/): Чаты и API, которые работают без VPN, боты, промпты, модели на своём компьютере
+- [VPN без лишних слов](https://aviamastersgh.github.io/vpn-articles/): Короткие разборы: почему VPN отваливается и что проверить
+- [VLESS и Reality](https://github.com/aviamastersgh/vless-russia): Как устроена ссылка vless://, какие программы подходят, ошибки и свой сервер
+- [Конфиги по протоколам](https://github.com/aviamastersgh/vpn-configs-russia): Отдельные файлы VLESS, Trojan, Shadowsocks, VMess и Hysteria2
+- [VPN с нуля за 7 шагов](https://github.com/aviamastersgh/vpn-guides-russia): Курс для новичка: от выбора программы до раздельного трафика
+- [Проверка VPN-подписки](https://github.com/aviamastersgh/vpn-tools-russia): Программа на Python: какие серверы из подписки отвечают с вашего компьютера
+- [Свой прокси для Telegram](https://github.com/aviamastersgh/telegram-proxy-russia): MTProto и SOCKS5 на своём сервере через Docker

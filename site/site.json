@@ -1,0 +1,45 @@
+{
+ "code": "llm",
+ "brand": "Бесплатные LLM API",
+ "accent": "#b93e0b",
+ "accent_dark": "#ff9d6b",
+ "menu": [
+  [
+   "Выбрать API",
+   "#pick"
+  ],
+  [
+   "Модели",
+   "modeli/"
+  ],
+  [
+   "Инструкции",
+   "#guides"
+  ],
+  [
+   "Из России",
+   "russia/"
+  ],
+  [
+   "Вопросы",
+   "#faq"
+  ]
+ ],
+ "groups": [
+  "Начало работы",
+  "Готовые решения",
+  "Полезно знать"
+ ],
+ "vpn": {
+  "title": "Нужен стабильный VPN для работы и учёбы?",
+  "text": "Носок VPN подключается через Telegram: до 10 устройств, трафик без ограничений, 15 с лишним стран и режимов.",
+  "button": "Подобрать VPN"
+ },
+ "footer": "Данные о зарубежных сервисах: awesome-free-llm-apis, лицензия CC0. Перевод и проверка доступности из России наши.",
+ "repo": "awesome-free-llm-apis-ru",
+ "goatcounter": "free-vpn-configs-for-russia",
+ "indexnow": "d92d946c99e99542e4ed87b59ad78ca5",
+ "verify": {
+  "google-site-verification": "BcbeMKVr0sIPWPD_ejDaDw7U6Yxz70i7dJWB1UbzQeY"
+ }
+}

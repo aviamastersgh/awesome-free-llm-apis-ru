@@ -1,3 +1,4 @@
+<!-- page: title=Бесплатный LLM API в Cline и Roo Code: настройка VS Code | desc=Как подключить бесплатный API нейросети к Cline и Roo Code в VS Code и какую модель выбрать по контексту и лимитам. | short=Cline и Roo Code | group=Готовые решения | n=10 | date=2027-01-01 -->
 # Бесплатный LLM API в редакторе кода: Cline и Roo Code
 
 Помощники для VS Code умеют работать с любым сервисом, который понимает формат OpenAI.
