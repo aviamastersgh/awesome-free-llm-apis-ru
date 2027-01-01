@@ -32,7 +32,9 @@ jobs:
         run: |
           git add -A data README.md assets/badges llms.txt llms-full.txt
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git -c user.name=awesome-free-llm-apis-ru -c user.email=bot@awesome-free-llm-apis-ru commit -q -m "update: services and limits"
+          git config user.name awesome-free-llm-apis-ru
+          git config user.email bot@awesome-free-llm-apis-ru
+          git commit -q -m "update: services and limits"
           git pull -q --rebase origin main
           git push -q
       - uses: actions/upload-pages-artifact@v5
