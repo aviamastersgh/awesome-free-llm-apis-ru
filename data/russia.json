@@ -1,0 +1,14 @@
+{
+ "checked": "2027-01-01",
+ "closed": {
+  "Google Gemini": "https://ai.google.dev/gemini-api/docs/available-regions",
+  "Groq": "https://community.groq.com/t/what-geographic-regions-does-groqcloud-serve/833",
+  "OpenRouter": "https://incrussia.ru/news/cloud-ru-otkryl-rossijskomu-biznesu-dostup-k-zarubezhnym-ii-modelyam/"
+ },
+ "services": [
+  {"name": "GigaChat API", "url": "https://developers.sber.ru/studio/", "need": "Сбер ID", "text": "365 млн токенов на 12 месяцев для физлиц, карта не нужна. Запросы идут по одному. Нужен сертификат Минцифры. [Подробная инструкция](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/gigachat-api.md).", "base": "https://api.giga.chat/v1", "source": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs",
+   "models": [["GigaChat-2", "Lite", "250 млн токенов в год"], ["GigaChat-3-Ultra", "Ultra", "50 млн токенов в год"], ["GigaChat-2-Pro", "Pro", "40 млн токенов в год"], ["GigaChat-2-Max", "Max", "25 млн токенов в год"]]},
+  {"name": "Yandex AI Studio", "url": "https://aistudio.yandex.ru/", "need": "Яндекс ID и карта", "text": "Грант новым пользователям после привязки карты, дальше оплата в рублях. Размер гранта смотрите при регистрации. [Подробная инструкция](https://github.com/aviamastersgh/free-ai-russia/blob/main/docs/yandex-ai-studio.md).", "base": "https://ai.api.cloud.yandex.net/v1", "source": "https://aistudio.yandex.ru/",
+   "models": [["gpt://<каталог>/aliceai-llm", "Alice AI LLM", "За счёт гранта"]]}
+ ]
+}
